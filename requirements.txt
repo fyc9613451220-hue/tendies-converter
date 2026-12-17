@@ -1,0 +1,3 @@
+pycryptodome
+tkinterdnd2
+pyinstaller
